@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "b594333863866bb3d89952680cb3f78f96dff4ec9f0f77ff51f502e4fb1c3c27",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261221T033128858155_assembly_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "bb266c8fbb1c1543538b7b7270fae019d79788c2bcf72fa930c610ba2f118233",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "Knotweed"
+}
